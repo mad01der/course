@@ -1,0 +1,45 @@
+﻿浣跨敤 GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+璁粌 LSTM 鍩虹嚎锛圗TH/UCY 鐪熷疄杞ㄨ抗 + 浠跨湡杞ㄨ抗锛?..
+璁粌 LSTM+锛堜綅绉?LSTM + 鍏宠仈 MLP + KF 铻嶅悎锛?..
+
+銆愬満鏅?銆慤CY-Zara02 澶氫汉浜ゅ弶锛堢湡瀹炴暟鎹級
+python.exe : Traceback (most recent call last):
+所在位置 C:\Users\jinyangLi\AppData\Local\Temp\ps-script-480a6037-babd-40c1-b655-eda68146b611.ps1:136 字符: 32
++ ... NG='utf-8'; & "C:\Users\jinyangLi\miniconda3\envs\course\python.exe"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "d:\course\main.py", line 343, in <module>
+    main()
+  File "d:\course\main.py", line 218, in main
+    cross = run_tracker_on_ethucy(
+  File "d:\course\main.py", line 80, in run_tracker_on_ethucy
+    lstm_opt_tracker.step(measurements[t])
+  File "d:\course\src\lstm_optimized.py", line 249, in step
+    lstm_pos = self._predict_lstm(track)
+  File "d:\course\src\lstm_optimized.py", line 224, in _predict_lstm
+    pred_nd = self.models.disp_lstm(inp).cpu().numpy()[0]
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped
+_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_im
+pl
+    return forward_call(*args, **kwargs)
+  File "d:\course\src\lstm_optimized.py", line 48, in forward
+    out, _ = self.lstm(x)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped
+_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_im
+pl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\rnn.py", line 1138, in forward
+    self.check_forward_args(input, hx, batch_sizes)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\rnn.py", line 1035, in check_forwa
+rd_args
+    self.check_input(input, batch_sizes)
+  File "C:\Users\jinyangLi\miniconda3\envs\course\lib\site-packages\torch\nn\modules\rnn.py", line 319, in check_input
+    raise ValueError(
+ValueError: RNN input dtype (torch.float64) does not match weight dtype (torch.float32). Convert input: input.to(torch.
+float32), or convert model: model.to(torch.float64)

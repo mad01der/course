@@ -1,0 +1,65 @@
+{
+  "scene1": {
+    "name": "多人交叉跟踪（真实数据）",
+    "source": "ETH/UCY (zara02)",
+    "purpose": "考察多人路径交叉时的跟踪能力",
+    "dataset": "zara02",
+    "ped_ids": [
+      112,
+      111,
+      70,
+      69
+    ],
+    "frame_start": 854,
+    "used_steps": 120,
+    "meas_noise": 0.3,
+    "kf_rmse": 1.001835993445791,
+    "lstm_rmse": 1.1728255121648874,
+    "lstm_opt_rmse": 3.7973131027148233
+  },
+  "scene2": {
+    "name": "复杂运动跟踪（真实数据）",
+    "source": "ETH/UCY (eth_hotel)",
+    "purpose": "考察真实行人复杂运动时的跟踪能力",
+    "dataset": "eth_hotel",
+    "ped_ids": [
+      369,
+      361,
+      371
+    ],
+    "frame_start": 1039,
+    "used_steps": 60,
+    "meas_noise": 0.3,
+    "kf_rmse": 0.27546707218945327,
+    "lstm_rmse": 0.84239671376326,
+    "lstm_opt_rmse": 0.4696611886732771,
+    "maneuver_start": 36,
+    "maneuver_end": 55,
+    "kf_maneuver_rmse": 0.27807721925954204,
+    "lstm_maneuver_rmse": 0.5483172572435193,
+    "lstm_opt_maneuver_rmse": 0.3964722502414383
+  },
+  "scene3": {
+    "name": "机动目标跟踪（仿真数据）",
+    "source": "仿真生成",
+    "purpose": "考察明显转弯机动时 KF 与 LSTM 的差异",
+    "dataset": "simulation",
+    "ped_ids": [
+      0,
+      1,
+      2
+    ],
+    "used_steps": 120,
+    "dt": 0.1,
+    "targets_desc": "目标1: 直线+转弯(cv_ct); 目标2/3: 匀速(cv)",
+    "meas_noise": 0.4,
+    "kf_rmse": 0.9951623848886157,
+    "lstm_rmse": 7.166864040265907,
+    "lstm_opt_rmse": 0.4261160975613058,
+    "maneuver_start": 50,
+    "maneuver_end": 120,
+    "kf_maneuver_rmse": 1.5216385815622289,
+    "lstm_maneuver_rmse": 3.224932549985062,
+    "lstm_opt_maneuver_rmse": 0.4365286035237813
+  }
+}
